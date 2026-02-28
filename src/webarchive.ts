@@ -57,8 +57,6 @@ export class WebArchive {
     if (deleted) {
       this.rebuildMerkle();
     }
-    this.rebuildMerkle();
-    }
     return deleted;
   }
 
